@@ -1,0 +1,2659 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+    <title>دایسون آنلاین — نمایشگاه تعاملی محصولات دایسون</title>
+    <meta name="description" content="نمایشگاه تعاملی محصولات دایسون آنلاین: سشوار و اتو مو، ایررپ، مراقبت از کف و دستگاه‌های تصفیه هوا با امکان انتخاب رنگ." />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/RokhFaNum-Bold.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/RokhFaNum-ExtraLight.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/PeydaWeb-Regular.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/PeydaWeb-Medium.woff2" crossorigin />
+    <link rel="preload" as="image" type="image/webp" href="/products/p_00.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/products/p_04.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/products/p_08.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/products/p_12.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/products/p_16.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/products/p_20.webp" fetchpriority="high" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      @font-face {
+        font-family: "Rokh";
+        src: url("/fonts/RokhFaNum-ExtraLight.woff2") format("woff2");
+        font-weight: 200;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Rokh";
+        src: url("/fonts/RokhFaNum-Medium.woff2") format("woff2");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Rokh";
+        src: url("/fonts/RokhFaNum-Bold.woff2") format("woff2");
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Peyda";
+        src: url("/fonts/PeydaWeb-Regular.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Peyda";
+        src: url("/fonts/PeydaWeb-Medium.woff2") format("woff2");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Peyda";
+        src: url("/fonts/PeydaWeb-SemiBold.woff2") format("woff2");
+        font-weight: 600;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      :root {
+        --bg: #F9F2E9;
+        --ghost: #F5E6D9;
+        --ink: #3E3A3C;
+        --muted: #6A6569;
+        --line: #E6D9D2;
+        --dot: #CFC6C2;
+        --n: calc(100vw / 1440);
+        --u: min(100vw / 1440, 100vh / 900);
+      }
+
+      *, *::before, *::after {
+        box-sizing: border-box;
+      }
+
+      html, body {
+        position: fixed;
+        inset: 0;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        height: 100dvh;
+        overflow: hidden;
+        overscroll-behavior: none;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Peyda", "Plus Jakarta Sans", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      .en {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: 500;
+        font-size: 0.9em;
+        letter-spacing: -0.015em;
+        direction: ltr;
+        unicode-bidi: isolate;
+      }
+
+      .hero {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        height: 100dvh;
+        overflow: hidden;
+        overscroll-behavior: none;
+      }
+
+      .caps {
+        font-size: max(10px, calc(11 * var(--n)));
+        font-weight: 500;
+        line-height: 1.65;
+      }
+
+      /* Top bar: 3-zone header with 4 categories */
+      .topbar {
+        position: absolute;
+        top: calc(28 * var(--n));
+        left: calc(42 * var(--n));
+        right: calc(42 * var(--n));
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: calc(28 * var(--n));
+        z-index: 40;
+      }
+
+      .logo {
+        font-family: "Plus Jakarta Sans", "Peyda", sans-serif;
+        font-size: max(20px, calc(26 * var(--n)));
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        line-height: 1;
+        color: var(--ink);
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+        direction: ltr;
+      }
+
+      .logo sup {
+        font-size: .5em;
+        font-weight: 500;
+        vertical-align: .9em;
+        margin-left: .04em;
+      }
+
+      .cat-nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: calc(28 * var(--n));
+      }
+
+      .cat-tab {
+        position: relative;
+        background: transparent;
+        border: none;
+        padding: 8px 2px;
+        font-family: "Rokh", "Peyda", sans-serif;
+        font-size: max(12.5px, calc(14 * var(--n)));
+        font-weight: 500;
+        color: var(--muted);
+        cursor: pointer;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: color .2s ease;
+      }
+
+      .cat-tab:hover {
+        color: var(--ink);
+      }
+
+      .cat-tab[aria-selected="true"] {
+        color: var(--ink);
+        font-weight: 500;
+      }
+
+      .cat-tab::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 2px;
+        height: 1.5px;
+        background: var(--ink);
+        transform: scaleX(0);
+        transform-origin: center;
+        transition: transform .3s cubic-bezier(.22, 1, .36, 1);
+      }
+
+      .cat-tab[aria-selected="true"]::after {
+        transform: scaleX(1);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: calc(14 * var(--n));
+        flex-shrink: 0;
+      }
+
+      .site-link {
+        font-size: max(11px, calc(11.5 * var(--n)));
+        font-weight: 500;
+        color: var(--muted);
+        text-decoration: none;
+        white-space: nowrap;
+        transition: color .2s ease;
+      }
+
+      .site-link:hover {
+        color: var(--ink);
+      }
+
+      .bag-btn {
+        position: relative;
+        width: max(32px, calc(38 * var(--n)));
+        height: max(32px, calc(38 * var(--n)));
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: transparent;
+        color: var(--ink);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        cursor: pointer;
+        transition: border-color .25s ease;
+      }
+
+      .bag-btn:hover {
+        border-color: var(--ink);
+      }
+
+      .bag-btn svg {
+        width: 42%;
+        height: 42%;
+        display: block;
+      }
+
+      .bag-badge {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        min-width: 17px;
+        height: 17px;
+        padding: 1px 4px 0;
+        border-radius: 999px;
+        background: var(--ink);
+        color: var(--bg);
+        font-family: "Rokh", sans-serif;
+        font-size: 10px;
+        font-weight: 500;
+        font-variant-numeric: tabular-nums;
+        line-height: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+        opacity: 0;
+        transform: scale(0);
+      }
+
+      .bag-badge.has-items {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      /* Edge metadata */
+      .label-right {
+        position: absolute;
+        right: calc(42 * var(--n));
+        top: calc(122 * var(--n));
+        color: var(--muted);
+        z-index: 20;
+      }
+
+      .label-left {
+        position: absolute;
+        left: calc(42 * var(--n));
+        top: calc(122 * var(--n));
+        text-align: left;
+        color: var(--muted);
+        z-index: 20;
+      }
+
+      .index {
+        position: absolute;
+        right: calc(42 * var(--n));
+        bottom: calc(46 * var(--n));
+        display: flex;
+        align-items: center;
+        z-index: 20;
+      }
+
+      .idx-num {
+        font-family: "Rokh", sans-serif;
+        font-size: max(32px, calc(50 * var(--n)));
+        font-weight: 200;
+        letter-spacing: -0.02em;
+        font-variant-numeric: tabular-nums;
+        line-height: 1.08;
+        height: 1.08em;
+        overflow: hidden;
+        direction: ltr;
+      }
+
+      .idx-num-inner {
+        display: block;
+        will-change: transform;
+      }
+
+      .idx-bar {
+        width: 1px;
+        height: calc(28 * var(--n));
+        background: var(--ink);
+        opacity: .45;
+        margin: 0 calc(18 * var(--n));
+        flex-shrink: 0;
+      }
+
+      .idx-labels {
+        position: relative;
+        min-width: 16em;
+      }
+
+      .idx-label {
+        font-size: max(10.5px, calc(12 * var(--n)));
+        transition: opacity .45s ease, transform .45s ease;
+      }
+
+      .idx-label-primary {
+        opacity: 1;
+        transform: translateY(0);
+        font-family: "Rokh", "Plus Jakarta Sans", sans-serif;
+        font-weight: 500;
+        line-height: 1.45;
+      }
+
+      .idx-label-primary .en {
+        font-weight: 500;
+        font-size: 0.92em;
+      }
+
+      .idx-label-primary .idx-cat-sub {
+        display: block;
+        font-family: "Peyda", sans-serif;
+        font-weight: 400;
+        font-size: max(9.5px, calc(10.5 * var(--n)));
+        color: var(--muted);
+        margin-top: 2px;
+      }
+
+      .idx-label-secondary {
+        position: absolute;
+        right: 0;
+        top: 0;
+        opacity: 0;
+        transform: translateY(8px);
+        pointer-events: none;
+      }
+
+      .hero.detail .idx-label-primary {
+        opacity: 0;
+        transform: translateY(-8px);
+      }
+
+      .hero.detail .idx-label-secondary {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .scroll-hint {
+        position: absolute;
+        bottom: calc(52 * var(--n));
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        gap: calc(10 * var(--n));
+        z-index: 20;
+        color: var(--muted);
+        pointer-events: none;
+      }
+
+      .scroll-hint svg {
+        width: max(12px, calc(15 * var(--n)));
+        height: auto;
+        display: block;
+        flex-shrink: 0;
+      }
+
+      .scroll-text {
+        font-size: max(10px, calc(10.5 * var(--n)));
+        white-space: nowrap;
+      }
+
+      /* Stage (full-viewport LTR coordinate frame for exact responsive ring math) */
+      .stage {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        touch-action: none;
+        cursor: grab;
+        user-select: none;
+        -webkit-user-select: none;
+        direction: ltr;
+        z-index: 10;
+        --item-size: 220px;
+      }
+
+      .stage.dragging {
+        cursor: grabbing;
+      }
+
+      .hero.detail .stage {
+        cursor: default;
+      }
+
+      .ghost {
+        position: absolute;
+        left: 0;
+        top: 120px;
+        width: 100%;
+        text-align: center;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-size: 160px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1;
+        color: var(--ghost);
+        pointer-events: none;
+        user-select: none;
+        -webkit-user-select: none;
+        overflow: hidden;
+        transition: opacity .25s ease;
+      }
+
+      .shadow {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 400px;
+        height: 30px;
+        border-radius: 50%;
+        background: radial-gradient(rgba(120, 96, 86, .16), rgba(120, 96, 86, .07) 55%, transparent);
+        filter: blur(3px);
+        pointer-events: none;
+        transform-origin: center center;
+        will-change: transform;
+      }
+
+      .dots {
+        position: absolute;
+        left: 50%;
+        top: 0;
+        transform: translate(-50%, -50%);
+        display: flex;
+        align-items: center;
+        gap: max(10px, calc(18 * var(--u)));
+        pointer-events: none;
+      }
+
+      .dot {
+        width: max(6px, calc(8.5 * var(--u)));
+        height: max(6px, calc(8.5 * var(--u)));
+        border-radius: 50%;
+        background: var(--dot);
+        transition: background-color .35s ease;
+      }
+
+      .dot.active {
+        background: var(--ink);
+      }
+
+      /* Product items */
+      .item {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: var(--item-size);
+        height: var(--item-size);
+        margin-left: calc(var(--item-size) * -0.5);
+        margin-top: calc(var(--item-size) * -0.5);
+        transform-origin: center center;
+        will-change: transform, opacity;
+        contain: layout style;
+        cursor: pointer;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .hero.detail .item {
+        cursor: default;
+      }
+
+      .item:focus-visible {
+        outline: 1px solid var(--ink);
+        outline-offset: -8px;
+        border-radius: 50%;
+      }
+
+      .art, .art2 {
+        position: absolute;
+        inset: 0;
+        background-size: contain;
+        background-position: center center;
+        background-repeat: no-repeat;
+        pointer-events: none;
+        backface-visibility: hidden;
+      }
+
+      .art2 {
+        opacity: 0;
+      }
+
+      .item.swap .art2 {
+        opacity: 1;
+        transition: opacity .35s ease;
+      }
+
+      /* Close button */
+      .close-btn {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: max(36px, calc(44 * var(--u)));
+        height: max(36px, calc(44 * var(--u)));
+        border-radius: 50%;
+        border: 1px solid var(--line);
+        background: rgba(249, 242, 233, .85);
+        color: var(--ink);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+        cursor: pointer;
+        z-index: 300;
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(.6);
+        pointer-events: none;
+        transition: opacity .25s ease, transform .35s cubic-bezier(.22, 1, .36, 1), border-color .25s ease;
+      }
+
+      .hero.detail .close-btn {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+        pointer-events: auto;
+        transition: opacity .35s ease .25s, transform .45s cubic-bezier(.22, 1, .36, 1) .25s, border-color .25s ease;
+      }
+
+      .close-btn:hover {
+        border-color: var(--ink);
+      }
+
+      .close-btn svg {
+        width: 36%;
+        height: 36%;
+        display: block;
+      }
+
+      /* Product detail panel (RTL) */
+      .panel {
+        position: absolute;
+        left: calc(820 * var(--u));
+        top: calc(315 * var(--u));
+        width: calc(490 * var(--u));
+        z-index: 250;
+        pointer-events: none;
+        direction: rtl;
+        text-align: right;
+      }
+
+      .hero.detail .panel {
+        pointer-events: auto;
+      }
+
+      .panel > * {
+        opacity: 0;
+        transform: translateY(calc(18 * var(--u)));
+        transition: opacity .3s ease, transform .4s cubic-bezier(.22, 1, .36, 1);
+      }
+
+      .hero.detail .panel > * {
+        opacity: 1;
+        transform: none;
+        transition: opacity .55s ease, transform .7s cubic-bezier(.22, 1, .36, 1);
+      }
+
+      .hero.detail .panel > *:nth-child(1) { transition-delay: 0s; }
+      .hero.detail .panel > *:nth-child(2) { transition-delay: .05s; }
+      .hero.detail .panel > *:nth-child(3) { transition-delay: .10s; }
+      .hero.detail .panel > *:nth-child(4) { transition-delay: .15s; }
+      .hero.detail .panel > *:nth-child(5) { transition-delay: .20s; }
+      .hero.detail .panel > *:nth-child(6) { transition-delay: .25s; }
+
+      .panel-cat {
+        font-size: max(10.5px, calc(12 * var(--u)));
+        color: var(--muted);
+        font-weight: 500;
+        line-height: 1.5;
+      }
+
+      .panel-title {
+        font-family: "Rokh", "Plus Jakarta Sans", sans-serif;
+        font-size: max(20px, calc(30 * var(--u)));
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        line-height: 1.38;
+        margin: calc(8 * var(--u)) 0 calc(12 * var(--u));
+        color: var(--ink);
+        text-wrap: balance;
+      }
+
+      .panel-title .en {
+        font-weight: 600;
+        font-size: 0.85em;
+        letter-spacing: -0.02em;
+      }
+
+      .panel-desc {
+        font-size: max(12.5px, calc(14 * var(--u)));
+        font-weight: 400;
+        line-height: 1.85;
+        color: var(--muted);
+        max-width: 34em;
+        margin: 0;
+      }
+
+      .panel-desc .en {
+        font-weight: 500;
+        font-size: 0.88em;
+      }
+
+      .color-name-line {
+        font-size: max(11px, calc(12 * var(--u)));
+        color: var(--ink);
+        font-weight: 600;
+        margin-top: calc(22 * var(--u));
+      }
+
+      .color-name-line > span {
+        color: var(--muted);
+        font-weight: 400;
+        margin-left: 6px;
+      }
+
+      .swatches {
+        display: flex;
+        align-items: center;
+        gap: calc(14 * var(--u));
+        margin-top: calc(12 * var(--u));
+        margin-bottom: calc(28 * var(--u));
+      }
+
+      .swatch {
+        position: relative;
+        width: max(22px, calc(26 * var(--u)));
+        height: max(22px, calc(26 * var(--u)));
+        border-radius: 50%;
+        border: none;
+        box-shadow: inset 0 0 0 1px rgba(62, 58, 60, .14);
+        padding: 0;
+        cursor: pointer;
+        transition: transform .2s ease;
+      }
+
+      .swatch:hover {
+        transform: scale(1.08);
+      }
+
+      .swatch::after {
+        content: "";
+        position: absolute;
+        inset: calc(-5 * var(--u));
+        border-radius: 50%;
+        border: 1.5px solid var(--ink);
+        opacity: 0;
+        transform: scale(.8);
+        transition: opacity .3s ease, transform .3s ease;
+        pointer-events: none;
+      }
+
+      .swatch[aria-checked="true"]::after {
+        opacity: .8;
+        transform: scale(1);
+      }
+
+      .panel-actions {
+        display: flex;
+        align-items: center;
+        gap: calc(22 * var(--u));
+        flex-wrap: wrap;
+      }
+
+      .add-btn {
+        background: transparent;
+        border: none;
+        border-bottom: 1.5px solid var(--ink);
+        padding: 0 0 5px 0;
+        font-family: inherit;
+        font-size: max(11.5px, calc(12.5 * var(--u)));
+        font-weight: 600;
+        color: var(--ink);
+        cursor: pointer;
+        display: inline-block;
+        transition: opacity .2s ease;
+      }
+
+      .add-btn:hover {
+        opacity: .72;
+      }
+
+      .ext-link {
+        font-size: max(11px, calc(11.5 * var(--u)));
+        font-weight: 500;
+        color: var(--muted);
+        text-decoration: none;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 5px;
+        transition: color .2s ease, border-color .2s ease;
+      }
+
+      .ext-link:hover {
+        color: var(--ink);
+        border-color: var(--ink);
+      }
+
+      /* Flying item */
+      .fly {
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 1000;
+        pointer-events: none;
+        background-size: contain;
+        background-position: center center;
+        background-repeat: no-repeat;
+        filter: drop-shadow(0 10px 14px rgba(90, 70, 60, .18));
+        transform-origin: center center;
+        will-change: transform, opacity;
+      }
+
+      /* Bag drawer */
+      .bag-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(62, 58, 60, .18);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity .25s ease;
+        z-index: 500;
+      }
+
+      .bag-backdrop.open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .bag-drawer {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: min(380px, 90vw);
+        background: var(--bg);
+        border-right: 1px solid var(--line);
+        padding: max(24px, env(safe-area-inset-top)) 24px max(24px, env(safe-area-inset-bottom));
+        display: flex;
+        flex-direction: column;
+        transform: translateX(-100%);
+        transition: transform .3s cubic-bezier(.22, 1, .36, 1);
+        z-index: 510;
+      }
+
+      .bag-drawer.open {
+        transform: translateX(0);
+      }
+
+      .bag-drawer-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 16px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .bag-drawer-title {
+        font-family: "Rokh", sans-serif;
+        font-size: 18px;
+        font-weight: 700;
+        margin: 0;
+      }
+
+      .bag-drawer-close {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        border: 1px solid var(--line);
+        background: transparent;
+        color: var(--ink);
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .bag-drawer-close:hover {
+        border-color: var(--ink);
+      }
+
+      .bag-list {
+        flex: 1;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: 16px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .bag-empty {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.7;
+        margin: 24px 0;
+      }
+
+      .bag-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .bag-thumb {
+        width: 56px;
+        height: 72px;
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        flex-shrink: 0;
+      }
+
+      .bag-info {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .bag-item-title {
+        font-family: "Rokh", "Plus Jakarta Sans", sans-serif;
+        font-size: 13.5px;
+        font-weight: 500;
+        margin: 0 0 4px;
+        line-height: 1.45;
+      }
+
+      .bag-item-color {
+        font-size: 11.5px;
+        color: var(--muted);
+      }
+
+      .bag-remove {
+        background: transparent;
+        border: none;
+        color: var(--muted);
+        font-family: inherit;
+        font-size: 11px;
+        font-weight: 500;
+        cursor: pointer;
+        padding: 6px;
+      }
+
+      .bag-remove:hover {
+        color: var(--ink);
+      }
+
+      .bag-drawer-foot {
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+      }
+
+      .bag-shop-btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 13px 16px;
+        background: var(--ink);
+        color: var(--bg);
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 600;
+        transition: background-color .2s ease;
+      }
+
+      .bag-shop-btn:hover {
+        background: #2C292A;
+      }
+
+      /* Portrait phone & portrait tablet */
+      @media (max-width: 820px) and (min-height: 521px), (max-width: 900px) and (orientation: portrait) {
+        .topbar {
+          top: max(12px, env(safe-area-inset-top));
+          left: 16px;
+          right: 16px;
+          flex-wrap: wrap;
+          row-gap: 8px;
+          column-gap: 12px;
+        }
+
+        .logo {
+          font-size: 20px;
+          order: 1;
+        }
+
+        .nav-actions {
+          order: 2;
+        }
+
+        .site-link,
+        .label-right,
+        .label-left,
+        .scroll-text {
+          display: none;
+        }
+
+        .cat-nav {
+          order: 3;
+          flex-basis: 100%;
+          justify-content: space-between;
+          gap: 6px;
+          padding-top: 4px;
+          border-top: 1px solid rgba(230, 217, 210, .65);
+        }
+
+        .cat-tab {
+          font-size: clamp(10.5px, 3vw, 12.5px);
+          padding: 6px 1px;
+        }
+
+        .index {
+          right: 18px;
+          bottom: max(18px, env(safe-area-inset-bottom));
+          transition: opacity .25s ease;
+        }
+
+        .idx-num {
+          font-size: 32px;
+        }
+
+        .idx-bar {
+          height: 22px;
+          margin: 0 12px;
+        }
+
+        .idx-label {
+          font-size: 11px;
+        }
+
+        .scroll-hint {
+          left: 18px;
+          right: auto;
+          bottom: max(24px, env(safe-area-inset-bottom));
+          transform: none;
+          gap: 0;
+          transition: opacity .25s ease;
+        }
+
+        .hero.detail .index,
+        .hero.detail .scroll-hint {
+          opacity: 0;
+          pointer-events: none;
+        }
+
+        .panel {
+          left: 20px;
+          right: 20px;
+          bottom: max(18px, env(safe-area-inset-bottom));
+          top: auto;
+          width: auto;
+          text-align: center;
+        }
+
+        .panel-cat {
+          font-size: 10.5px;
+        }
+
+        .panel-title {
+          font-size: clamp(17px, 4.8vw, 22px);
+          line-height: 1.32;
+          margin: 4px 0 6px;
+        }
+
+        .panel-desc {
+          font-size: clamp(11.5px, 3.1vw, 13px);
+          line-height: 1.6;
+          margin: 0 auto;
+        }
+
+        .color-name-line {
+          margin-top: 10px;
+          font-size: 11.5px;
+        }
+
+        .swatches {
+          justify-content: center;
+          gap: 12px;
+          margin-top: 8px;
+          margin-bottom: 12px;
+        }
+
+        .swatch {
+          width: 24px;
+          height: 24px;
+        }
+
+        .panel-actions {
+          justify-content: center;
+          gap: 18px;
+        }
+      }
+
+      /* Landscape phone */
+      @media (max-height: 520px) and (orientation: landscape) {
+        :root {
+          --n: calc(100vw / 1000);
+        }
+
+        .topbar {
+          top: 10px;
+          left: 20px;
+          right: 20px;
+        }
+
+        .site-link,
+        .label-right,
+        .label-left {
+          display: none;
+        }
+
+        .panel-title {
+          font-size: clamp(16px, 4.2vh, 21px);
+          margin: 4px 0 6px;
+        }
+
+        .panel-desc {
+          font-size: clamp(11px, 2.8vh, 12.5px);
+          line-height: 1.55;
+        }
+
+        .color-name-line {
+          margin-top: 10px;
+        }
+
+        .swatches {
+          margin-top: 8px;
+          margin-bottom: 12px;
+        }
+      }
+
+      /* Reduced motion */
+      @media (prefers-reduced-motion: reduce) {
+        .panel > *,
+        .idx-label,
+        .dot,
+        .shadow,
+        .art2,
+        .swatch::after,
+        .close-btn,
+        .idx-num-inner,
+        .bag-drawer,
+        .bag-backdrop {
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="hero" id="hero">
+      <header class="topbar" id="el-topbar">
+        <a href="https://dysononline.ir/" target="_blank" rel="noopener noreferrer" class="logo">DYSON<sup>°</sup></a>
+
+        <nav class="cat-nav" id="cat-nav" role="tablist" aria-label="دسته‌بندی محصولات"></nav>
+
+        <div class="nav-actions">
+          <a href="https://dysononline.ir/" target="_blank" rel="noopener noreferrer" class="site-link">dysononline.ir</a>
+          <button type="button" class="bag-btn" id="bag-btn" aria-label="سبد خرید، ۰ کالا">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3.5 5.5h9l-.7 8h-7.6z" />
+              <path d="M5.8 5.5V4.4a2.2 2.2 0 0 1 4.4 0v1.1" />
+            </svg>
+            <span class="bag-badge" id="bag-badge" aria-hidden="true"></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="label-right caps" id="el-right">فروشگاه تخصصی دایسون آنلاین — ۶ محصول برگزیده در هر دسته</div>
+      <div class="label-left caps" id="el-left">نمایشگاه تعاملی<br />انتخاب رنگ در لحظه</div>
+
+      <div class="stage" id="stage">
+        <div class="ghost" id="el-ghost" aria-hidden="true">SUPERSONIC</div>
+        <div class="shadow" id="el-shadow" aria-hidden="true"></div>
+        <div class="dots" id="el-dots" aria-hidden="true">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+
+        <button type="button" class="close-btn" id="close-btn" aria-label="بستن">
+          <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true">
+            <path d="M1.5 1.5l9 9M10.5 1.5l-9 9" />
+          </svg>
+        </button>
+
+        <section class="panel" id="panel" aria-hidden="true">
+          <div class="panel-cat" id="panel-cat"></div>
+          <h2 class="panel-title" id="panel-title"></h2>
+          <p class="panel-desc" id="panel-desc"></p>
+          <div class="color-name-line" id="color-name-line"><span>رنگ انتخابی:</span><strong id="color-name"></strong></div>
+          <div class="swatches" id="swatches" role="radiogroup" aria-label="رنگ محصول"></div>
+          <div class="panel-actions">
+            <button type="button" class="add-btn" id="add-btn">افزودن به سبد خرید ←</button>
+            <a href="https://dysononline.ir/" target="_blank" rel="noopener noreferrer" class="ext-link" id="product-link">مشاهده در دایسون آنلاین</a>
+          </div>
+        </section>
+      </div>
+
+      <div class="index" id="el-index">
+        <div class="idx-num"><span class="idx-num-inner" id="idx-num">01</span></div>
+        <div class="idx-bar" aria-hidden="true"></div>
+        <div class="idx-labels">
+          <div class="idx-label idx-label-primary" id="idx-label-primary">
+            <span id="idx-title-text"></span>
+            <span class="idx-cat-sub" id="idx-cat-sub">سشوار و اتو مو</span>
+          </div>
+          <div class="idx-label idx-label-secondary">انتخاب رنگ<br /><span style="color:var(--muted)">برای پیش‌نمایش کلیک کنید</span></div>
+        </div>
+      </div>
+
+      <div class="scroll-hint" id="el-scroll" aria-hidden="true">
+        <svg viewBox="0 0 20 12" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M1 6h18M5 2L1 6l4 4M15 2l4 4-4 4" />
+        </svg>
+        <span class="scroll-text">برای چرخش بکشید یا کلیک کنید</span>
+      </div>
+    </main>
+
+    <div class="bag-backdrop" id="bag-backdrop"></div>
+    <aside class="bag-drawer" id="bag-drawer" aria-hidden="true" aria-label="سبد خرید">
+      <div class="bag-drawer-head">
+        <h3 class="bag-drawer-title">سبد خرید دایسون</h3>
+        <button type="button" class="bag-drawer-close" id="bag-drawer-close" aria-label="بستن سبد خرید">
+          <svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+            <path d="M1.5 1.5l9 9M10.5 1.5l-9 9" />
+          </svg>
+        </button>
+      </div>
+      <div class="bag-list" id="bag-list">
+        <p class="bag-empty">هنوز محصولی به سبد خرید اضافه نشده است.</p>
+      </div>
+      <div class="bag-drawer-foot">
+        <a href="https://dysononline.ir/" target="_blank" rel="noopener noreferrer" class="bag-shop-btn">تکمیل خرید در dysononline.ir</a>
+      </div>
+    </aside>
+
+    <script>
+      (() => {
+        const CATALOG = [
+          {
+            id: "dryers",
+            label: "سشوار و اتو مو",
+            ghost: "SUPERSONIC",
+            url: "https://dysononline.ir/product-category/hair-care/heir-dryer/",
+            products: [
+              {
+                name: "سشوار هوشمند Supersonic Nural HD16",
+                short: "Supersonic Nural HD16",
+                category: "سشوار هوشمند · سری HD16",
+                description: "مجهز به سنسورهای هوشمند تنظیم خودکار دما برای محافظت از پوست سر و حفظ درخشندگی طبیعی موها.",
+                url: "https://dysononline.ir/product-category/hair-care/heir-dryer/",
+                colors: [
+                  { name: "صورتی سرامیکی / رزگلد", hex: "#DFB4AA", image: "/products/p_00.webp" },
+                  { name: "بنفش جاسپر", hex: "#5C3B54", image: "/products/p_01.webp" },
+                  { name: "آبی وینکا / توپاز", hex: "#4B6492", image: "/products/p_02.webp" },
+                  { name: "پتینه سرامیکی / توپاز", hex: "#7D9B95", image: "/products/p_03.webp" }
+                ]
+              },
+              {
+                name: "اتو موی بخار و هوا Airstrait HT01",
+                short: "Airstrait HT01",
+                category: "اتو مو · خشک و صاف هم‌زمان",
+                description: "صاف‌کردن مو از حالت خیس به خشک تنها با جریان هوای پرفشار و بدون صفحات داغ و آسیب حرارتی.",
+                url: "https://dysononline.ir/product-category/hair-care/hair-iron/",
+                colors: [
+                  { name: "آبی پروس / مسی", hex: "#2B4D6B", image: "/products/p_04.webp" },
+                  { name: "صورتی سرامیکی / رزگلد", hex: "#DFB4AA", image: "/products/p_05.webp" },
+                  { name: "مشکی انیکس / طلایی", hex: "#2E2D30", image: "/products/p_06.webp" },
+                  { name: "نیکل / مسی", hex: "#9E9A96", image: "/products/p_07.webp" }
+                ]
+              },
+              {
+                name: "سشوار فوق‌سبک Supersonic R HD17",
+                short: "Supersonic R HD17",
+                category: "سشوار حرفه‌ای · طراحی ارگونومیک R",
+                description: "کوچک‌ترین و سبک‌ترین سشوار حرفه‌ای دایسون با گرمایش یکنواخت و سری‌های هوشمند RFID.",
+                url: "https://dysononline.ir/product-category/hair-care/heir-dryer/",
+                colors: [
+                  { name: "صورتی کانزان", hex: "#DA92A2", image: "/products/p_08.webp" },
+                  { name: "آبی وینکا / توپاز", hex: "#4B6492", image: "/products/p_09.webp" },
+                  { name: "بنفش جاسپر", hex: "#5C3B54", image: "/products/p_10.webp" },
+                  { name: "صورتی سرامیکی / رزگلد", hex: "#DFB4AA", image: "/products/p_11.webp" }
+                ]
+              },
+              {
+                name: "سشوار Supersonic Nural با دیفیوزر",
+                short: "Nural With Diffuser",
+                category: "سشوار هوشمند · سری دیفیوزردار",
+                description: "دارای دیفیوزر دوحالته Wave+Curl برای فرم‌دهی طبیعی فر مو و حفظ رطوبت تارهای مو.",
+                url: "https://dysononline.ir/product-category/hair-care/heir-dryer/",
+                colors: [
+                  { name: "قرمز مخملی / طلایی", hex: "#8C2533", image: "/products/p_12.webp" },
+                  { name: "برنز توت‌فرنگی / صورتی", hex: "#C98C80", image: "/products/p_13.webp" },
+                  { name: "صورتی کانزان", hex: "#DA92A2", image: "/products/p_14.webp" },
+                  { name: "آبی وینکا / توپاز", hex: "#4B6492", image: "/products/p_15.webp" }
+                ]
+              },
+              {
+                name: "اتو موی Airstrait کالکشن ویژه",
+                short: "Airstrait Limited",
+                category: "اتو مو · رنگ‌های کلکسیونی",
+                description: "نسخه لیمیتد اتو موی دایسون با موتور دیجیتال Hyperdymium و سنسور تشخیص خودکار حرکت.",
+                url: "https://dysononline.ir/product-category/hair-care/hair-iron/",
+                colors: [
+                  { name: "ابریشم کهربایی", hex: "#D8A16E", image: "/products/p_16.webp" },
+                  { name: "ساکورا پینک", hex: "#E9BDC6", image: "/products/p_17.webp" },
+                  { name: "بنفش جاسپر", hex: "#5C3B54", image: "/products/p_18.webp" },
+                  { name: "قرمز مخملی / طلایی", hex: "#8C2533", image: "/products/p_19.webp" }
+                ]
+              },
+              {
+                name: "سشوار کلاسیک Supersonic HD08",
+                short: "Supersonic HD08",
+                category: "سشوار کلاسیک · پنج سری مغناطیسی",
+                description: "موتور دیجیتال V9 با سرعت ۱۱۰ هزار دور در دقیقه برای خشک‌کردن فوق‌سریع و کنترل هوشمند حرارت.",
+                url: "https://dysononline.ir/product-category/hair-care/heir-dryer/",
+                colors: [
+                  { name: "نیکل / سرخابی", hex: "#B83B66", image: "/products/p_20.webp" },
+                  { name: "مشکی / نقره‌ای (Origin)", hex: "#3A3B3E", image: "/products/p_21.webp" }
+                ]
+              }
+            ]
+          },
+          {
+            id: "airwrap",
+            label: "ایررپ",
+            ghost: "AIRWRAP",
+            url: "https://dysononline.ir/product-category/hair-care/airwrap/",
+            products: [
+              {
+                name: "ایررپ هوشمند Airwrap Co-anda2x SW HS09",
+                short: "Airwrap Co-anda2x SW",
+                category: "ایررپ هوشمند · موهای صاف و موج‌دار",
+                description: "نسل جدید ایررپ با قدرت هوای دو برابری Coanda برای فر، موج و صاف‌کردن مو بدون آسیب حرارتی.",
+                url: "https://dysononline.ir/product-category/hair-care/airwrap/",
+                colors: [
+                  { name: "صورتی سرامیکی / رزگلد", hex: "#DFB4AA", image: "/products/p_22.webp" },
+                  { name: "بنفش جاسپر", hex: "#5C3B54", image: "/products/p_23.webp" },
+                  { name: "ابریشم کهربایی", hex: "#D8A16E", image: "/products/p_24.webp" },
+                  { name: "قرمز مخملی / طلایی", hex: "#8C2533", image: "/products/p_25.webp" }
+                ]
+              },
+              {
+                name: "ایررپ هوشمند Airwrap i.d. SW HS08",
+                short: "Airwrap i.d. SW",
+                category: "ایررپ هوشمند · اتصال بلوتوث i.d.",
+                description: "قابلیت اتصال به اپلیکیشن MyDyson برای تنظیم خودکار زمان پیچش، حالت‌دهی و تثبیت با باد سرد.",
+                url: "https://dysononline.ir/product-category/hair-care/airwrap/",
+                colors: [
+                  { name: "آبی وینکا / توپاز", hex: "#4B6492", image: "/products/p_26.webp" },
+                  { name: "آبی پادشاهی / مسی", hex: "#2B4D6B", image: "/products/p_27.webp" },
+                  { name: "صورتی سرامیکی / رزگلد", hex: "#DFB4AA", image: "/products/p_28.webp" },
+                  { name: "قرمز مخملی / طلایی", hex: "#8C2533", image: "/products/p_29.webp" }
+                ]
+              },
+              {
+                name: "ایررپ هوشمند Airwrap Co-anda2x CC HS09",
+                short: "Airwrap Co-anda2x CC",
+                category: "ایررپ هوشمند · موهای فر و مجعد",
+                description: "طراحی‌شده با سری‌های تخصصی برای تعریف فرهای طبیعی، حجم‌دهی ریشه و کاهش وز مو.",
+                url: "https://dysononline.ir/product-category/hair-care/airwrap/",
+                colors: [
+                  { name: "ابریشم کهربایی", hex: "#D8A16E", image: "/products/p_30.webp" },
+                  { name: "صورتی سرامیکی / رزگلد", hex: "#DFB4AA", image: "/products/p_31.webp" },
+                  { name: "بنفش جاسپر", hex: "#5C3B54", image: "/products/p_32.webp" }
+                ]
+              },
+              {
+                name: "ایررپ ۲۰۲۶ هوشمند Airwrap HS09",
+                short: "Airwrap 2026 HS09",
+                category: "ایررپ ۲۰۲۶ · کالکشن جدید",
+                description: "نسخه ۲۰۲۶ ایررپ هوشمند با فناوری آیرودینامیک پیشرفته و باکس چرمی هماهنگ با رنگ بدنه.",
+                url: "https://dysononline.ir/product-category/hair-care/airwrap/",
+                colors: [
+                  { name: "آلو / مسی", hex: "#6D3E4C", image: "/products/p_33.webp" },
+                  { name: "صورتی سرامیکی / رزگلد", hex: "#DFB4AA", image: "/products/p_34.webp" },
+                  { name: "بنفش جاسپر", hex: "#5C3B54", image: "/products/p_35.webp" },
+                  { name: "زردآلویی سرامیکی / توپاز", hex: "#E3A483", image: "/products/p_36.webp" }
+                ]
+              },
+              {
+                name: "ایررپ هوشمند Airwrap i.d. CC HS08",
+                short: "Airwrap i.d. CC",
+                category: "ایررپ هوشمند · سری Curly & Coily",
+                description: "پکیج کامل حالت‌دهنده چندکاره برای موهای فر به همراه دیفیوزر و شانه‌های دندانه پهن.",
+                url: "https://dysononline.ir/product-category/hair-care/airwrap/",
+                colors: [
+                  { name: "پتینه سرامیکی / توپاز", hex: "#7D9B95", image: "/products/p_37.webp" },
+                  { name: "آبی وینکا / توپاز", hex: "#4B6492", image: "/products/p_38.webp" },
+                  { name: "صورتی سرامیکی / رزگلد", hex: "#DFB4AA", image: "/products/p_39.webp" },
+                  { name: "بنفش جاسپر", hex: "#5C3B54", image: "/products/p_40.webp" }
+                ]
+              },
+              {
+                name: "ایررپ i.d. کالکشن ساکورا و کهربا",
+                short: "Airwrap i.d. Limited",
+                category: "ایررپ هوشمند · ادیشن محدود",
+                description: "رنگ‌بندی کلکسیونی ایررپ i.d. با لوله مخروطی Conical Barrel برای فرهای نزدیک‌تر به ریشه.",
+                url: "https://dysononline.ir/product-category/hair-care/airwrap/",
+                colors: [
+                  { name: "ساکورا پینک", hex: "#E9BDC6", image: "/products/p_41.webp" },
+                  { name: "ابریشم کهربایی", hex: "#D8A16E", image: "/products/p_42.webp" },
+                  { name: "بنفش جاسپر", hex: "#5C3B54", image: "/products/p_43.webp" },
+                  { name: "زردآلویی سرامیکی / توپاز", hex: "#E3A483", image: "/products/p_44.webp" }
+                ]
+              }
+            ]
+          },
+          {
+            id: "floorcare",
+            label: "مراقبت از کف",
+            ghost: "FLOORCARE",
+            url: "https://dysononline.ir/product-category/floorcare/",
+            products: [
+              {
+                name: "جاروشارژی V16 Piston Animal",
+                short: "V16 Piston Animal",
+                category: "جاروشارژی پرچم‌دار · سری V16",
+                description: "قدرتمندترین جاروشارژی دایسون با مخزن فشرده‌ساز گردوغبار و برس ضدگره‌خوردگی مو.",
+                url: "https://dysononline.ir/product-category/floorcare/cordless-vacuums/",
+                colors: [
+                  { name: "نقره‌ای / مسی", hex: "#A8A9AD", image: "/products/p_45.webp" },
+                  { name: "مشکی مات / مسی (Submarine)", hex: "#2E2B2E", image: "/products/p_46.webp" }
+                ]
+              },
+              {
+                name: "جاروشارژی هوشمند V15 Detect",
+                short: "V15 Detect",
+                category: "جاروشارژی لیزردار · ۲۴۰ وات مکش",
+                description: "دارای فناوری نور سبز Fluffy Optic برای آشکارسازی ذرات میکروسکوپی و سنسور شمارش گردوغبار.",
+                url: "https://dysononline.ir/product-category/floorcare/cordless-vacuums/",
+                colors: [
+                  { name: "زرد / نیکل", hex: "#E2B42D", image: "/products/p_47.webp" },
+                  { name: "مسی / نیکل (Absolute)", hex: "#B86B43", image: "/products/p_48.webp" },
+                  { name: "آبی پروس / نیکل (Submarine)", hex: "#2B4D6B", image: "/products/p_49.webp" }
+                ]
+              },
+              {
+                name: "جاروشارژی Gen5 Detect",
+                short: "Gen5 Detect",
+                category: "جاروشارژی نسل پنجم · فیلتراسیون HEPA",
+                description: "مجهز به موتور نسل پنجم Hyperdymium با ۲۸۰AW مکش، فیلتراسیون ویروس و ۷۰ دقیقه شارژدهی.",
+                url: "https://dysononline.ir/product-category/floorcare/cordless-vacuums/",
+                colors: [
+                  { name: "بنفش / نیکل (Absolute)", hex: "#674478", image: "/products/p_50.webp" },
+                  { name: "آبی پروس / مسی (Outsize)", hex: "#2C4B6E", image: "/products/p_51.webp" }
+                ]
+              },
+              {
+                name: "جاروشارژی سبک V12 Detect Slim",
+                short: "V12 Detect Slim",
+                category: "جاروشارژی فوق‌سبک · سری V12",
+                description: "طراحی بسیار سبک با دکمه پاور فشاری (بدون نیاز به نگه‌داشتن ماشه) و قابلیت شست‌وشوی سطوح.",
+                url: "https://dysononline.ir/product-category/floorcare/cordless-vacuums/",
+                colors: [
+                  { name: "طلایی / نیکل", hex: "#C9A24D", image: "/products/p_52.webp" },
+                  { name: "آبی / طلایی (Submarine)", hex: "#325A78", image: "/products/p_53.webp" }
+                ]
+              },
+              {
+                name: "جاروشارژی کلاسیک V8",
+                short: "Dyson V8",
+                category: "جاروشارژی روزمره · سبک و پرکاربرد",
+                description: "عملکرد بی‌سیم سریع با ۱۴ سیکلون قدرتمند، مناسب تمیزکاری روزانه فرش، پارکت و خودرو.",
+                url: "https://dysononline.ir/product-category/floorcare/cordless-vacuums/",
+                colors: [
+                  { name: "نیکل / قرمز (Absolute)", hex: "#9C3940", image: "/products/p_54.webp" },
+                  { name: "نقره‌ای / زرد (Extra)", hex: "#D6B43B", image: "/products/p_55.webp" }
+                ]
+              },
+              {
+                name: "جاروبرقی ایستاده Ball Animal 3",
+                short: "Ball Animal 3",
+                category: "جاروبرقی سیم‌دار · قدرت مکش بالا",
+                description: "طراحی توپی Ball با چرخش روان روی فرش‌های پرزبلند و فناوری Motorbar برای جمع‌آوری موی حیوانات.",
+                url: "https://dysononline.ir/product-category/floorcare/upright-vacuums/",
+                colors: [
+                  { name: "مسی", hex: "#B86A42", image: "/products/p_56.webp" },
+                  { name: "نیکل", hex: "#8F9398", image: "/products/p_57.webp" },
+                  { name: "طلایی", hex: "#C9A449", image: "/products/p_58.webp" }
+                ]
+              }
+            ]
+          },
+          {
+            id: "purifiers",
+            label: "تصفیه هوا",
+            ghost: "PURIFIER",
+            url: "https://dysononline.ir/product-category/air-treatment/air-purifiers/",
+            products: [
+              {
+                name: "تصفیه هوا HushJet Compact & Pure",
+                short: "HushJet Purifier",
+                category: "تصفیه هوا · فناوری جریان متمرکز",
+                description: "طراحی کامپکت و فوق‌کم‌صدا با فناوری پرتاب هوای HushJet و فیلتراسیون چندلایه برای فضاهای مدرن.",
+                url: "https://dysononline.ir/product-category/air-treatment/air-purifiers/",
+                colors: [
+                  { name: "مشکی / فیروزه‌ای (HJ10)", hex: "#2E4F54", image: "/products/p_59.webp" },
+                  { name: "صورتی سنگی / مسی", hex: "#D4A49C", image: "/products/p_60.webp" },
+                  { name: "بنفش فولادی / برنز", hex: "#5C526B", image: "/products/p_61.webp" }
+                ]
+              },
+              {
+                name: "تصفیه هوا Hot+Cool HP2 De-NOx PH04",
+                short: "Hot+Cool PH04",
+                category: "تصفیه، گرمایش و سرمایش · فیلتر K-Carbon",
+                description: "تصفیه هوای HEPA H13 و حذف فرمالدئید و گازهای NOx با قابلیت گرمایش و خنک‌کنندگی تا ۷۰ مترمربع.",
+                url: "https://dysononline.ir/product-category/air-treatment/air-purifiers/",
+                colors: [
+                  { name: "سفید / طلایی", hex: "#E7DFD2", image: "/products/p_62.webp" },
+                  { name: "نیکل / طلایی", hex: "#8D8E92", image: "/products/p_63.webp" }
+                ]
+              },
+              {
+                name: "تصفیه هوا Big+Quiet Formaldehyde",
+                short: "Big+Quiet BP04",
+                category: "تصفیه هوا · پوشش تا ۱۰۰ مترمربع",
+                description: "قدرتمندترین و کم‌صداترین دستگاه تصفیه هوا دایسون برای سالن‌های بزرگ با کاتالیزور تخریب فرمالدئید.",
+                url: "https://dysononline.ir/product-category/air-treatment/air-purifiers/",
+                colors: [
+                  { name: "آبی پروس / طلایی (BP04)", hex: "#2E4D6B", image: "/products/p_64.webp" },
+                  { name: "آبی / نقره‌ای (BP03)", hex: "#4B6C8F", image: "/products/p_65.webp" },
+                  { name: "نقره‌ای / آبی (BP06)", hex: "#A5ABB0", image: "/products/p_66.webp" }
+                ]
+              },
+              {
+                name: "تصفیه هوا Purifier Cool PC2 De-NOx",
+                short: "Purifier Cool PC2",
+                category: "تصفیه هوا و فن · سری TP",
+                description: "جذب ۹۹.۹۵٪ ذرات تا ۰.۱ میکرون و آلاینده‌های شهری NO2 به همراه چرخش ۳۵۰ درجه هوای تصفیه‌شده.",
+                url: "https://dysononline.ir/product-category/air-treatment/air-purifiers/",
+                colors: [
+                  { name: "سفید / طلایی (TP09)", hex: "#DFD5C3", image: "/products/p_67.webp" },
+                  { name: "سفید / نقره‌ای (PC1)", hex: "#D8DADC", image: "/products/p_68.webp" },
+                  { name: "سفید / مسی (TP12)", hex: "#B97D5B", image: "/products/p_69.webp" }
+                ]
+              },
+              {
+                name: "تصفیه هوا و رطوبت‌ساز PH05",
+                short: "Humidify+Cool PH05",
+                category: "تصفیه و رطوبت‌رسانی بهداشتی",
+                description: "ترکیب تصفیه هوای HEPA و رطوبت‌رسانی بدون مه با اشعه UV-C برای حذف باکتری‌های آب.",
+                url: "https://dysononline.ir/product-category/air-treatment/air-purifiers/",
+                colors: [
+                  { name: "سفید / طلایی (PH05)", hex: "#DFD5C3", image: "/products/p_70.webp" },
+                  { name: "سفید / نقره‌ای (HP10)", hex: "#D8DADC", image: "/products/p_71.webp" }
+                ]
+              },
+              {
+                name: "تصفیه هوا Purifier Cool TP03",
+                short: "Purifier Cool TP03",
+                category: "تصفیه هوا · کنترل هوشمند کیفیت هوا",
+                description: "سنجش مداوم کیفیت هوا با حسگرهای داخلی و فیلتر کربن فعال جهت حذف بوها و آلرژن‌های خانگی.",
+                url: "https://dysononline.ir/product-category/air-treatment/air-purifiers/",
+                colors: [
+                  { name: "سفید / نقره‌ای (TP03)", hex: "#D8DADC", image: "/products/p_72.webp" },
+                  { name: "سفید / طلایی (TP09)", hex: "#DFD5C3", image: "/products/p_67.webp" }
+                ]
+              }
+            ]
+          }
+        ];
+
+        if ("serviceWorker" in navigator) {
+          window.addEventListener("load", () => {
+            navigator.serviceWorker.register("/sw.js").catch(() => {});
+          });
+        }
+
+        // Ring geometry constants
+        const S0 = 0.97;
+        const N = 6;
+        const STEP = (Math.PI * 2) / N;
+        const OMEGA = STEP / 4.2;
+
+        const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const phonePortraitQuery = window.matchMedia("(max-width: 820px) and (min-height: 521px), (max-width: 900px) and (orientation: portrait)");
+        const phoneLandscapeQuery = window.matchMedia("(max-height: 520px) and (orientation: landscape)");
+
+        const hero = document.getElementById("hero");
+        const topbarEl = document.getElementById("el-topbar");
+        const stage = document.getElementById("stage");
+        const catNav = document.getElementById("cat-nav");
+        const ghostEl = document.getElementById("el-ghost");
+        const shadowEl = document.getElementById("el-shadow");
+        const dotsEl = document.getElementById("el-dots");
+        const dotEls = Array.from(dotsEl.querySelectorAll(".dot"));
+        const closeBtn = document.getElementById("close-btn");
+        const panel = document.getElementById("panel");
+        const panelCat = document.getElementById("panel-cat");
+        const panelTitle = document.getElementById("panel-title");
+        const panelDesc = document.getElementById("panel-desc");
+        const colorNameEl = document.getElementById("color-name");
+        const swatchesEl = document.getElementById("swatches");
+        const addBtn = document.getElementById("add-btn");
+        const productLink = document.getElementById("product-link");
+        const bagBtn = document.getElementById("bag-btn");
+        const bagBadge = document.getElementById("bag-badge");
+        const idxNumEl = document.getElementById("idx-num");
+        const idxTitleText = document.getElementById("idx-title-text");
+        const idxCatSub = document.getElementById("idx-cat-sub");
+
+        const bagBackdrop = document.getElementById("bag-backdrop");
+        const bagDrawer = document.getElementById("bag-drawer");
+        const bagDrawerClose = document.getElementById("bag-drawer-close");
+        const bagList = document.getElementById("bag-list");
+
+        // Responsive layout cache (zero per-frame DOM reads)
+        const layout = {
+          vw: window.innerWidth,
+          vh: window.innerHeight,
+          u: 1,
+          itemSize: 220,
+          cx: window.innerWidth / 2,
+          cy: window.innerHeight / 2,
+          rx: 200,
+          drop: 80,
+          tilt: 9,
+          targetX: window.innerWidth / 2,
+          targetY: window.innerHeight / 2,
+          targetScale: 1.12,
+          isPortrait: false,
+        };
+
+        // Measured horizontal visual half-width ratio per category (cutout + 6deg tilt at side scale)
+        const CAT_HALF_VIS_RATIO = [0.180, 0.078, 0.290, 0.243];
+
+        function computeLayout() {
+          const vw = stage.clientWidth || window.innerWidth;
+          const vh = stage.clientHeight || window.innerHeight;
+          const isPortrait = phonePortraitQuery.matches;
+          const isLandscapePhone = !isPortrait && phoneLandscapeQuery.matches;
+
+          layout.vw = vw;
+          layout.vh = vh;
+          layout.isPortrait = isPortrait;
+
+          if (isPortrait) {
+            const topRect = topbarEl.getBoundingClientRect();
+            const topSafe = Math.max(78, topRect.bottom) + 10;
+            const bottomSafe = vh - 70;
+            const availH = Math.max(200, bottomSafe - topSafe);
+            const availW = Math.max(260, vw - 16);
+
+            const itemSize = Math.round(Math.min(availW * 0.72, availH * 0.58, 340));
+            const cx = vw * 0.5;
+            const cy = Math.round(topSafe + availH * 0.41);
+            const halfVisRatio = CAT_HALF_VIS_RATIO[activeCatIdx] || 0.24;
+            const rx = Math.max(70, Math.round(vw * 0.5 - 4 - itemSize * halfVisRatio));
+            const drop = Math.round(Math.min(62, availH * 0.14));
+
+            layout.u = itemSize / 470;
+            layout.itemSize = itemSize;
+            layout.cx = cx;
+            layout.cy = cy;
+            layout.rx = rx;
+            layout.drop = drop;
+            layout.tilt = 6;
+
+            stage.style.setProperty("--item-size", `${itemSize}px`);
+
+            ghostEl.style.top = `${Math.max(topSafe + 4, Math.round(cy - itemSize * 0.56))}px`;
+            ghostEl.style.fontSize = `${Math.round(Math.min(vw * 0.21, 130))}px`;
+
+            const shadowW = Math.round(Math.min(vw * 0.88, rx * 2 + itemSize * 0.35));
+            shadowEl.style.left = `${Math.round(cx - shadowW * 0.5)}px`;
+            shadowEl.style.top = `${Math.round(cy + drop + itemSize * 0.36)}px`;
+            shadowEl.style.width = `${shadowW}px`;
+            shadowEl.style.height = "22px";
+            shadowEl.style.filter = "blur(3px)";
+
+            dotsEl.style.left = `${cx}px`;
+            dotsEl.style.top = `${Math.round(cy + drop + itemSize * 0.49)}px`;
+
+            panel.style.left = "";
+            panel.style.top = "";
+            panel.style.width = "";
+
+            const panelH = Math.max(195, Math.min(vh * 0.48, panel.offsetHeight || 225));
+            const detailBottom = vh - 20 - panelH - 12;
+            const detailAvailH = Math.max(140, detailBottom - topSafe);
+            const targetScale = Math.min(1.14, Math.max(0.70, (detailAvailH * 0.88) / itemSize));
+            const targetX = cx;
+            const targetY = Math.round(topSafe + detailAvailH * 0.50);
+
+            layout.targetX = targetX;
+            layout.targetY = targetY;
+            layout.targetScale = targetScale;
+
+            const closeX = Math.min(vw - 26, Math.round(targetX + itemSize * targetScale * 0.36));
+            const closeY = Math.max(topSafe + 18, Math.round(targetY - itemSize * targetScale * 0.36));
+            closeBtn.style.left = `${closeX}px`;
+            closeBtn.style.top = `${closeY}px`;
+          } else {
+            const u = Math.min(vw / 1440, vh / 900);
+            const ox = vw * 0.5 - 720 * u;
+            const oy = vh * (isLandscapePhone ? 0.54 : 0.52) - 450 * u;
+            const itemSize = 470 * u;
+            const cx = ox + 718 * u;
+            const cy = oy + 418 * u;
+            const rx = Math.min(411 * u, Math.max(80, vw * 0.5 - 12 - itemSize * 0.45));
+
+            layout.u = u;
+            layout.itemSize = itemSize;
+            layout.cx = cx;
+            layout.cy = cy;
+            layout.rx = rx;
+            layout.drop = 110 * u;
+            layout.tilt = 9;
+
+            stage.style.setProperty("--item-size", `${itemSize}px`);
+
+            ghostEl.style.top = `${oy + 120 * u}px`;
+            ghostEl.style.fontSize = `${220 * u}px`;
+
+            shadowEl.style.left = `${ox + 370 * u}px`;
+            shadowEl.style.top = `${oy + 682 * u}px`;
+            shadowEl.style.width = `${700 * u}px`;
+            shadowEl.style.height = `${48 * u}px`;
+            shadowEl.style.filter = `blur(${3 * u}px)`;
+
+            dotsEl.style.left = `${ox + 720 * u}px`;
+            dotsEl.style.top = `${oy + 744 * u}px`;
+
+            panel.style.left = `${ox + 820 * u}px`;
+            if (isLandscapePhone) {
+              const topRect = topbarEl.getBoundingClientRect();
+              const panelLeft = ox + 820 * u;
+              const landscapePanelW = Math.min(vw - panelLeft - 20, Math.max(490 * u, 280));
+              panel.style.top = `${Math.max(topRect.bottom + 8, oy + 205 * u)}px`;
+              panel.style.width = `${landscapePanelW}px`;
+            } else {
+              panel.style.top = `${oy + 315 * u}px`;
+              panel.style.width = `${490 * u}px`;
+            }
+
+            const targetX = ox + 445 * u;
+            const targetY = oy + 425 * u;
+            const targetScale = 1.12;
+
+            layout.targetX = targetX;
+            layout.targetY = targetY;
+            layout.targetScale = targetScale;
+
+            closeBtn.style.left = `${targetX + 195 * targetScale * u}px`;
+            closeBtn.style.top = `${targetY - 195 * targetScale * u}px`;
+          }
+        }
+
+        // State
+        let activeCatIdx = 0;
+        let selectedColorIdxs = [0, 0, 0, 0, 0, 0];
+        let base = 0;
+        let fling = 0;
+        let autoWeight = 1;
+        let isDragging = false;
+        let pointerDown = false;
+        let dragPointerId = null;
+        let startX = 0;
+        let lastX = 0;
+        let lastMoveTime = 0;
+        let velocity = 0;
+        let suppressClick = false;
+
+        let chosenIdx = -1;
+        let isDetailOpen = false;
+        let d = 0;
+        let dStart = 0;
+        let dFrom = 0;
+        let dTo = 0;
+        let dAnimating = false;
+
+        let entered = reducedMotionQuery.matches ? 1 : 0;
+        let ringEntranceStart = null;
+        let ringEntDur = 460;
+        let entranceReady = reducedMotionQuery.matches;
+
+        let hoveredIdx = -1;
+        let currentIdxNum = "01";
+        let numRollTimer = null;
+
+        let swapTimer = null;
+        let bounceStart = -1;
+
+        const bagItems = [];
+        let addResetTimer = null;
+        let frontIdx = 0;
+
+        // Build 6 item nodes inside .stage
+        const itemEls = [];
+        const artEls = [];
+        const art2Els = [];
+        const lastZ = new Array(N).fill(-1);
+        const lastOp = new Array(N).fill(-1);
+        const lastPe = new Array(N).fill("");
+        const poses = new Array(N).fill(null).map(() => ({ x: 0, y: 0, scale: S0, rot: 0, c: 1, z: 1 }));
+
+        for (let i = 0; i < N; i++) {
+          const el = document.createElement("div");
+          el.className = "item";
+          el.setAttribute("role", "button");
+          el.setAttribute("tabindex", "0");
+
+          const art = document.createElement("div");
+          art.className = "art";
+
+          const art2 = document.createElement("div");
+          art2.className = "art2";
+
+          el.appendChild(art);
+          el.appendChild(art2);
+          stage.insertBefore(el, closeBtn);
+
+          itemEls.push(el);
+          artEls.push(art);
+          art2Els.push(art2);
+        }
+
+        // Build 4 category tabs at the top
+        const catTabEls = CATALOG.map((cat, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "cat-tab";
+          btn.setAttribute("role", "tab");
+          btn.setAttribute("aria-selected", idx === 0 ? "true" : "false");
+          btn.textContent = cat.label;
+          btn.addEventListener("pointerenter", () => preloadCategoryImages(idx), { passive: true });
+          btn.addEventListener("click", () => switchCategory(idx));
+          catNav.appendChild(btn);
+          return btn;
+        });
+
+        function safeUrl(url) {
+          return `url("${encodeURI(url)}")`;
+        }
+
+        const LATIN_RUN_RE = /[A-Za-z0-9](?:[A-Za-z0-9.+&-]| +(?=[A-Za-z0-9&]))*[A-Za-z0-9.]|[A-Za-z0-9]+/g;
+
+        function setBilingualText(el, str) {
+          const text = String(str || "");
+          el.textContent = "";
+          let lastIdx = 0;
+          LATIN_RUN_RE.lastIndex = 0;
+          let match;
+
+          while ((match = LATIN_RUN_RE.exec(text)) !== null) {
+            if (match.index > lastIdx) {
+              el.appendChild(document.createTextNode(text.slice(lastIdx, match.index)));
+            }
+            const span = document.createElement("span");
+            span.className = "en";
+            span.textContent = match[0];
+            el.appendChild(span);
+            lastIdx = LATIN_RUN_RE.lastIndex;
+          }
+
+          if (lastIdx < text.length) {
+            el.appendChild(document.createTextNode(text.slice(lastIdx)));
+          }
+        }
+
+        function currentCategory() {
+          return CATALOG[activeCatIdx];
+        }
+
+        const warmedUrls = new Set();
+        function warmImage(src) {
+          const uri = encodeURI(src);
+          if (warmedUrls.has(uri)) return;
+          warmedUrls.add(uri);
+          const img = new Image();
+          img.decoding = "async";
+          img.referrerPolicy = "no-referrer";
+          img.onload = () => {
+            if (typeof img.decode === "function") {
+              img.decode().catch(() => {});
+            }
+          };
+          img.src = uri;
+        }
+
+        function preloadCategoryImages(catIdx) {
+          const cat = CATALOG[catIdx];
+          cat.products.forEach((prod) => {
+            prod.colors.forEach((col) => warmImage(col.image));
+          });
+        }
+
+        function warmRemainingCatalogInIdle() {
+          const rest = [];
+          CATALOG.forEach((cat, catIdx) => {
+            cat.products.forEach((prod) => {
+              prod.colors.forEach((col, cIdx) => {
+                if (catIdx !== 0 || cIdx !== 0) rest.push(col.image);
+              });
+            });
+          });
+          let ptr = 0;
+          const step = () => {
+            const end = Math.min(ptr + 6, rest.length);
+            while (ptr < end) warmImage(rest[ptr++]);
+            if (ptr < rest.length) {
+              window.setTimeout(step, 80);
+            }
+          };
+          if ("requestIdleCallback" in window) {
+            window.requestIdleCallback(step, { timeout: 600 });
+          } else {
+            window.setTimeout(step, 250);
+          }
+        }
+
+        function applyCategoryToRing(catIdx) {
+          const cat = CATALOG[catIdx];
+          selectedColorIdxs = new Array(N).fill(0);
+          ghostEl.textContent = cat.ghost;
+
+          cat.products.forEach((prod, idx) => {
+            const col = prod.colors[0];
+            itemEls[idx].classList.remove("swap");
+            art2Els[idx].style.opacity = "0";
+            artEls[idx].style.backgroundImage = safeUrl(col.image);
+            itemEls[idx].setAttribute("aria-label", `${prod.name} - ${col.name}`);
+          });
+
+          if (!isDetailOpen) {
+            setIndexDisplay("01", cat.products[0].short, cat.label);
+          }
+
+          preloadCategoryImages(catIdx);
+        }
+
+        function switchCategory(catIdx) {
+          if (catIdx === activeCatIdx && !isDetailOpen) return;
+          activeCatIdx = catIdx;
+
+          catTabEls.forEach((tab, idx) => {
+            tab.setAttribute("aria-selected", idx === catIdx ? "true" : "false");
+          });
+
+          if (isDetailOpen || d > 0) {
+            isDetailOpen = false;
+            hero.classList.remove("detail");
+            panel.setAttribute("aria-hidden", "true");
+            itemEls.forEach((el) => el.setAttribute("tabindex", "0"));
+            d = 0;
+            dAnimating = false;
+            chosenIdx = -1;
+          }
+
+          if (swapTimer !== null) {
+            clearTimeout(swapTimer);
+            swapTimer = null;
+          }
+
+          applyCategoryToRing(catIdx);
+          computeLayout();
+
+          if (!reducedMotionQuery.matches) {
+            ringEntDur = 320;
+            ringEntranceStart = performance.now();
+            entered = 0;
+          }
+        }
+
+        // Index number roll & label update
+        function setIndexDisplay(numStr, shortTitle, catLabel) {
+          setBilingualText(idxTitleText, shortTitle);
+          idxCatSub.textContent = catLabel;
+
+          if (numStr === currentIdxNum) return;
+          currentIdxNum = numStr;
+
+          if (numRollTimer !== null) {
+            clearTimeout(numRollTimer);
+            numRollTimer = null;
+          }
+
+          if (reducedMotionQuery.matches) {
+            idxNumEl.textContent = numStr;
+            idxNumEl.style.transition = "none";
+            idxNumEl.style.transform = "translateY(0)";
+            return;
+          }
+
+          idxNumEl.style.transition = "transform .7s cubic-bezier(.65,0,.35,1)";
+          idxNumEl.style.transform = "translateY(-110%)";
+
+          numRollTimer = window.setTimeout(() => {
+            numRollTimer = null;
+            idxNumEl.style.transition = "none";
+            idxNumEl.textContent = currentIdxNum;
+            idxNumEl.style.transform = "translateY(110%)";
+            void idxNumEl.offsetHeight;
+            idxNumEl.style.transition = "transform .7s cubic-bezier(.65,0,.35,1)";
+            idxNumEl.style.transform = "translateY(0)";
+          }, 300);
+        }
+
+        function resetIndexDisplay() {
+          const cat = currentCategory();
+          setIndexDisplay("01", cat.products[0].short, cat.label);
+        }
+
+        // Item hover & open
+        itemEls.forEach((el, idx) => {
+          el.addEventListener("pointerenter", () => {
+            hoveredIdx = idx;
+            if (!isDetailOpen && d === 0) {
+              const cat = currentCategory();
+              setIndexDisplay(String(idx + 1).padStart(2, "0"), cat.products[idx].short, cat.label);
+            }
+          });
+
+          el.addEventListener("pointerleave", () => {
+            if (hoveredIdx === idx) hoveredIdx = -1;
+            if (!isDetailOpen && d === 0) {
+              resetIndexDisplay();
+            }
+          });
+
+          el.addEventListener("click", (e) => {
+            e.stopPropagation();
+            if (suppressClick) return;
+            if (isDetailOpen || d > 0) return;
+            openDetail(idx);
+          });
+
+          el.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              if (!isDetailOpen && d === 0) {
+                openDetail(idx);
+              }
+            }
+          });
+        });
+
+        // Drag & fling on .stage
+        stage.addEventListener("pointerdown", (e) => {
+          if (e.button !== 0) return;
+          if (isDetailOpen || d > 0) return;
+
+          pointerDown = true;
+          isDragging = false;
+          suppressClick = false;
+          dragPointerId = e.pointerId;
+          startX = e.clientX;
+          lastX = e.clientX;
+          lastMoveTime = performance.now();
+          velocity = 0;
+        });
+
+        window.addEventListener("pointermove", (e) => {
+          if (!pointerDown || e.pointerId !== dragPointerId) return;
+
+          const now = performance.now();
+          const totalDx = Math.abs(e.clientX - startX);
+
+          if (!isDragging && totalDx > 6) {
+            isDragging = true;
+            suppressClick = true;
+            fling = 0;
+            stage.classList.add("dragging");
+            try {
+              stage.setPointerCapture(dragPointerId);
+            } catch (_) {}
+          }
+
+          if (isDragging) {
+            const dx = e.clientX - lastX;
+            const dTheta = dx / Math.max(40, layout.rx);
+            base += dTheta;
+
+            const dtMs = Math.max(4, now - lastMoveTime);
+            const instV = dTheta * (16.7 / dtMs);
+            velocity = 0.6 * velocity + 0.4 * instV;
+          }
+
+          lastX = e.clientX;
+          lastMoveTime = now;
+        });
+
+        function endDrag(e) {
+          if (!pointerDown || (e.pointerId !== undefined && e.pointerId !== dragPointerId)) return;
+          pointerDown = false;
+
+          if (isDragging) {
+            isDragging = false;
+            stage.classList.remove("dragging");
+            try {
+              if (stage.hasPointerCapture(dragPointerId)) {
+                stage.releasePointerCapture(dragPointerId);
+              }
+            } catch (_) {}
+
+            const elapsedSinceMove = performance.now() - lastMoveTime;
+            const decayedV = elapsedSinceMove > 60 ? 0 : velocity;
+            fling = Math.max(-0.12, Math.min(0.12, decayedV));
+            autoWeight = 0;
+
+            window.setTimeout(() => {
+              suppressClick = false;
+            }, 0);
+          }
+
+          dragPointerId = null;
+        }
+
+        window.addEventListener("pointerup", endDrag);
+        window.addEventListener("pointercancel", endDrag);
+
+        function renderSwatches(prod, activeColIdx) {
+          swatchesEl.innerHTML = "";
+          prod.colors.forEach((col, cIdx) => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "swatch";
+            btn.setAttribute("role", "radio");
+            btn.setAttribute("aria-checked", cIdx === activeColIdx ? "true" : "false");
+            btn.setAttribute("aria-label", col.name);
+            btn.title = col.name;
+            btn.style.backgroundColor = col.hex;
+            btn.addEventListener("click", () => selectColour(cIdx));
+            swatchesEl.appendChild(btn);
+          });
+        }
+
+        function syncPanelContent(idx) {
+          const cat = currentCategory();
+          const prod = cat.products[idx];
+          const cIdx = selectedColorIdxs[idx] || 0;
+          const col = prod.colors[cIdx];
+
+          setBilingualText(panelCat, prod.category);
+          setBilingualText(panelTitle, prod.name);
+          setBilingualText(panelDesc, prod.description);
+          setBilingualText(colorNameEl, col.name);
+          productLink.href = prod.url;
+          renderSwatches(prod, cIdx);
+        }
+
+        function openDetail(idx) {
+          chosenIdx = idx;
+          isDetailOpen = true;
+          fling = 0;
+          isDragging = false;
+          pointerDown = false;
+          stage.classList.remove("dragging");
+
+          syncPanelContent(idx);
+          computeLayout();
+
+          hero.classList.add("detail");
+          panel.setAttribute("aria-hidden", "false");
+
+          const cat = currentCategory();
+          setIndexDisplay(String(idx + 1).padStart(2, "0"), cat.products[idx].short, cat.label);
+
+          itemEls.forEach((el, i) => {
+            if (i !== idx) el.setAttribute("tabindex", "-1");
+          });
+
+          dFrom = d;
+          dTo = 1;
+          dStart = performance.now();
+          dAnimating = true;
+
+          closeBtn.focus({ preventScroll: true });
+        }
+
+        function closeDetail() {
+          if (!isDetailOpen) return;
+          isDetailOpen = false;
+          hero.classList.remove("detail");
+          panel.setAttribute("aria-hidden", "true");
+
+          const restoreIdx = chosenIdx;
+          itemEls.forEach((el) => el.setAttribute("tabindex", "0"));
+
+          dFrom = d;
+          dTo = 0;
+          dStart = performance.now();
+          dAnimating = true;
+
+          if (addResetTimer !== null) {
+            clearTimeout(addResetTimer);
+            addResetTimer = null;
+            addBtn.textContent = "افزودن به سبد خرید ←";
+          }
+
+          if (restoreIdx >= 0) {
+            itemEls[restoreIdx].focus({ preventScroll: true });
+          }
+
+          hoveredIdx = -1;
+          resetIndexDisplay();
+        }
+
+        closeBtn.addEventListener("click", closeDetail);
+
+        window.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") {
+            if (bagDrawer.classList.contains("open")) {
+              e.preventDefault();
+              closeBagDrawer();
+              return;
+            }
+            if (isDetailOpen) {
+              e.preventDefault();
+              closeDetail();
+            }
+          }
+        });
+
+        let resizeRaf = 0;
+        const scheduleLayout = () => {
+          if (resizeRaf) return;
+          resizeRaf = requestAnimationFrame(() => {
+            resizeRaf = 0;
+            computeLayout();
+          });
+        };
+        window.addEventListener("resize", scheduleLayout, { passive: true });
+        window.addEventListener("orientationchange", scheduleLayout, { passive: true });
+
+        // Swatch colour switching
+        function selectColour(newColIdx) {
+          if (chosenIdx < 0) return;
+          const prod = currentCategory().products[chosenIdx];
+          if (newColIdx === selectedColorIdxs[chosenIdx]) return;
+
+          selectedColorIdxs[chosenIdx] = newColIdx;
+          const col = prod.colors[newColIdx];
+          const itemEl = itemEls[chosenIdx];
+          const art = artEls[chosenIdx];
+          const art2 = art2Els[chosenIdx];
+          const newBg = safeUrl(col.image);
+
+          setBilingualText(colorNameEl, col.name);
+          itemEl.setAttribute("aria-label", `${prod.name} - ${col.name}`);
+
+          Array.from(swatchesEl.children).forEach((sw, i) => {
+            sw.setAttribute("aria-checked", i === newColIdx ? "true" : "false");
+          });
+
+          if (swapTimer !== null) {
+            clearTimeout(swapTimer);
+            swapTimer = null;
+          }
+
+          if (reducedMotionQuery.matches) {
+            art.style.backgroundImage = newBg;
+            itemEl.classList.remove("swap");
+            art2.style.opacity = "0";
+            return;
+          }
+
+          art2.style.transition = "";
+          art2.style.opacity = "";
+          art2.style.backgroundImage = newBg;
+          void art2.offsetHeight;
+          itemEl.classList.add("swap");
+
+          bounceStart = performance.now();
+
+          swapTimer = window.setTimeout(() => {
+            swapTimer = null;
+            art.style.backgroundImage = newBg;
+            art2.style.transition = "none";
+            itemEl.classList.remove("swap");
+            art2.style.opacity = "0";
+            void art2.offsetHeight;
+            art2.style.transition = "";
+            art2.style.opacity = "";
+          }, 360);
+        }
+
+        // Add to bag & bag drawer
+        addBtn.addEventListener("click", () => {
+          if (chosenIdx < 0) return;
+          const cat = currentCategory();
+          const prod = cat.products[chosenIdx];
+          const col = prod.colors[selectedColorIdxs[chosenIdx] || 0];
+
+          addBtn.textContent = "به سبد اضافه شد ✓";
+          if (addResetTimer !== null) clearTimeout(addResetTimer);
+          addResetTimer = window.setTimeout(() => {
+            addResetTimer = null;
+            addBtn.textContent = "افزودن به سبد خرید ←";
+          }, 1800);
+
+          const entry = {
+            title: prod.name,
+            color: col.name,
+            image: col.image,
+          };
+
+          if (reducedMotionQuery.matches) {
+            addBagItem(entry, false);
+            return;
+          }
+
+          const itemEl = itemEls[chosenIdx];
+          const pieceRect = itemEl.getBoundingClientRect();
+          const bagRect = bagBtn.getBoundingClientRect();
+
+          const fly = document.createElement("div");
+          fly.className = "fly";
+          fly.style.width = `${pieceRect.width}px`;
+          fly.style.height = `${pieceRect.height}px`;
+          fly.style.backgroundImage = safeUrl(col.image);
+          document.body.appendChild(fly);
+
+          const startPosX = pieceRect.left;
+          const startPosY = pieceRect.top;
+          const endPosX = bagRect.left + bagRect.width / 2 - pieceRect.width / 2;
+          const endPosY = bagRect.top + bagRect.height / 2 - pieceRect.height / 2;
+
+          const ctrlX = startPosX + 0.62 * (endPosX - startPosX);
+          const ctrlY = Math.max(0, Math.min(startPosY, endPosY) - 0.12 * pieceRect.height);
+
+          const endScale = Math.max(0.04, (bagRect.width * 0.9) / pieceRect.width);
+          const keyframes = [];
+          const steps = 25;
+
+          for (let i = 0; i < steps; i++) {
+            const t = i / (steps - 1);
+            const u = 1 - t;
+            const x = u * u * startPosX + 2 * u * t * ctrlX + t * t * endPosX;
+            const y = u * u * startPosY + 2 * u * t * ctrlY + t * t * endPosY;
+
+            let s;
+            if (t <= 0.12) {
+              s = 1 + 0.06 * Math.sin((t / 0.12) * (Math.PI / 2));
+            } else {
+              const p = (t - 0.12) / 0.88;
+              s = 1.06 + (endScale - 1.06) * Math.pow(p, 0.55);
+            }
+
+            const rot = -14 * Math.sin(Math.PI * t);
+            const opacity = t <= 0.9 ? 1 : 1 - 0.6 * ((t - 0.9) / 0.1);
+
+            keyframes.push({
+              transform: `translate(${x}px, ${y}px) scale(${s}) rotate(${rot}deg)`,
+              opacity,
+            });
+          }
+
+          const anim = fly.animate(keyframes, {
+            duration: 950,
+            easing: "cubic-bezier(.45,0,.25,1)",
+            fill: "forwards",
+          });
+
+          anim.onfinish = () => {
+            fly.remove();
+            addBagItem(entry, true);
+          };
+          anim.oncancel = () => {
+            fly.remove();
+          };
+        });
+
+        function renderBagList() {
+          if (bagItems.length === 0) {
+            bagList.innerHTML = `<p class="bag-empty">هنوز محصولی به سبد خرید اضافه نشده است.</p>`;
+            return;
+          }
+          bagList.innerHTML = "";
+          bagItems.forEach((item, idx) => {
+            const row = document.createElement("div");
+            row.className = "bag-row";
+
+            const thumb = document.createElement("div");
+            thumb.className = "bag-thumb";
+            thumb.style.backgroundImage = safeUrl(item.image);
+
+            const info = document.createElement("div");
+            info.className = "bag-info";
+            const t = document.createElement("p");
+            t.className = "bag-item-title";
+            setBilingualText(t, item.title);
+            const c = document.createElement("div");
+            c.className = "bag-item-color";
+            setBilingualText(c, item.color);
+            info.appendChild(t);
+            info.appendChild(c);
+
+            const rm = document.createElement("button");
+            rm.type = "button";
+            rm.className = "bag-remove";
+            rm.textContent = "حذف";
+            rm.addEventListener("click", () => {
+              bagItems.splice(idx, 1);
+              updateBagBadge(false);
+              renderBagList();
+            });
+
+            row.appendChild(thumb);
+            row.appendChild(info);
+            row.appendChild(rm);
+            bagList.appendChild(row);
+          });
+        }
+
+        function updateBagBadge(animate, wasEmpty = false) {
+          const count = bagItems.length;
+          bagBadge.textContent = count > 0 ? String(count) : "";
+          bagBtn.setAttribute("aria-label", `سبد خرید، ${count} کالا`);
+
+          if (count === 0) {
+            bagBadge.classList.remove("has-items");
+            return;
+          }
+
+          bagBadge.classList.add("has-items");
+          if (!animate) return;
+
+          if (wasEmpty) {
+            bagBadge.animate(
+              [{ transform: "scale(0)" }, { transform: "scale(1)" }],
+              { duration: 450, easing: "cubic-bezier(.34,1.56,.64,1)", fill: "forwards" }
+            );
+          } else {
+            bagBadge.animate(
+              [
+                { transform: "scale(1)" },
+                { transform: "scale(1.45)", offset: 0.45 },
+                { transform: "scale(1)" },
+              ],
+              { duration: 420, delay: 60, easing: "ease-out" }
+            );
+          }
+
+          bagBtn.animate(
+            [
+              { transform: "scale(1) rotate(0deg)" },
+              { transform: "scale(1.28) rotate(-8deg)", offset: 0.35 },
+              { transform: "scale(0.94) rotate(4deg)", offset: 0.7 },
+              { transform: "scale(1) rotate(0deg)" },
+            ],
+            { duration: 520, easing: "ease-out" }
+          );
+        }
+
+        function addBagItem(entry, animate) {
+          const wasEmpty = bagItems.length === 0;
+          bagItems.push(entry);
+          updateBagBadge(animate, wasEmpty);
+          renderBagList();
+        }
+
+        function openBagDrawer() {
+          bagBackdrop.classList.add("open");
+          bagDrawer.classList.add("open");
+          bagDrawer.setAttribute("aria-hidden", "false");
+          bagDrawerClose.focus({ preventScroll: true });
+        }
+
+        function closeBagDrawer() {
+          bagBackdrop.classList.remove("open");
+          bagDrawer.classList.remove("open");
+          bagDrawer.setAttribute("aria-hidden", "true");
+          bagBtn.focus({ preventScroll: true });
+        }
+
+        bagBtn.addEventListener("click", openBagDrawer);
+        bagDrawerClose.addEventListener("click", closeBagDrawer);
+        bagBackdrop.addEventListener("click", closeBagDrawer);
+
+        // Fast non-blocking entrance
+        function startRingEntrance() {
+          if (entranceReady && ringEntranceStart !== null) return;
+          entranceReady = true;
+          ringEntDur = 460;
+          ringEntranceStart = performance.now();
+          warmRemainingCatalogInIdle();
+        }
+
+        function waitForInitialImages() {
+          if (reducedMotionQuery.matches) {
+            entranceReady = true;
+            entered = 1;
+            warmRemainingCatalogInIdle();
+            return;
+          }
+
+          const failsafe = window.setTimeout(startRingEntrance, 380);
+          const firstImages = CATALOG[0].products.map((p) => p.colors[0].image);
+          let loaded = 0;
+
+          firstImages.forEach((src) => {
+            const img = new Image();
+            img.decoding = "async";
+            img.referrerPolicy = "no-referrer";
+            const done = () => {
+              loaded += 1;
+              if (loaded >= firstImages.length) {
+                clearTimeout(failsafe);
+                startRingEntrance();
+              }
+            };
+            img.onload = () => {
+              warmedUrls.add(encodeURI(src));
+              done();
+            };
+            img.onerror = done;
+            img.src = encodeURI(src);
+            if (img.complete) {
+              warmedUrls.add(encodeURI(src));
+              done();
+            }
+          });
+        }
+
+        // Main GPU-accelerated animation loop
+        let lastTime = performance.now();
+        let lastShadowT = "";
+        let lastDotsOp = "";
+
+        function easeInOutCubic(t) {
+          return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+        }
+
+        function tick(now) {
+          const rawDt = (now - lastTime) / 1000;
+          lastTime = now;
+          const dt = document.hidden ? 0 : Math.min(0.05, Math.max(0, rawDt));
+
+          if (ringEntranceStart !== null && entered < 1) {
+            entered = Math.min(1, (now - ringEntranceStart) / ringEntDur);
+          }
+
+          if (!isDragging && !isDetailOpen && d === 0 && !reducedMotionQuery.matches) {
+            if (Math.abs(fling) > 0) {
+              base += fling * (dt * 60);
+              fling *= Math.pow(0.92, dt * 60);
+              if (Math.abs(fling) < 0.0005) fling = 0;
+            }
+            if (autoWeight < 1) {
+              autoWeight = Math.min(1, autoWeight + 0.8 * dt);
+            }
+            base += OMEGA * dt * autoWeight;
+          }
+
+          if (dAnimating) {
+            const dur = reducedMotionQuery.matches ? 1 : 480;
+            const rawT = Math.min(1, (now - dStart) / dur);
+            const eased = easeInOutCubic(rawT);
+            d = dFrom + (dTo - dFrom) * eased;
+            if (rawT >= 1) {
+              d = dTo;
+              dAnimating = false;
+              if (d === 0) chosenIdx = -1;
+            }
+          }
+
+          let bounceFactor = 1;
+          if (bounceStart >= 0) {
+            const bt = (now - bounceStart) / 380;
+            if (bt >= 1) {
+              bounceStart = -1;
+            } else {
+              bounceFactor = 1 + 0.035 * Math.sin(Math.PI * bt);
+            }
+          }
+
+          let bestC = -2;
+          let bestIdx = 0;
+          const { cx, cy, rx, drop, tilt, targetX, targetY, targetScale } = layout;
+
+          for (let i = 0; i < N; i++) {
+            const theta = base + i * STEP;
+            const c = Math.cos(theta);
+            const s = Math.sin(theta);
+            const k = (1 + c) * 0.5;
+
+            poses[i].x = cx + rx * s;
+            poses[i].y = cy + (1 - k) * drop;
+            poses[i].scale = S0 * (0.72 + 0.28 * k);
+            poses[i].z = Math.round(k * 100) + 1;
+            poses[i].rot = tilt * s;
+            poses[i].c = c;
+
+            if (c > bestC) {
+              bestC = c;
+              bestIdx = i;
+            }
+          }
+
+          if (bestIdx !== frontIdx) {
+            frontIdx = bestIdx;
+            dotEls.forEach((dot, idx) => {
+              dot.classList.toggle("active", idx === frontIdx);
+            });
+          }
+
+          const chosenPose = chosenIdx >= 0 ? poses[chosenIdx] : null;
+          const driftDist = Math.min(260, rx * 0.78);
+
+          for (let i = 0; i < N; i++) {
+            const el = itemEls[i];
+            const pose = poses[i];
+
+            let yEnt = 0;
+            let sEnt = 1;
+            let opEnt = 1;
+            if (!reducedMotionQuery.matches) {
+              if (!entranceReady || ringEntranceStart === null) {
+                opEnt = 0;
+                yEnt = 22;
+                sEnt = 0.96;
+              } else if (entered < 1) {
+                const rawP = (entered * ringEntDur - (1 - pose.c) * 90) / (ringEntDur * 0.72);
+                const p = Math.max(0, Math.min(1, rawP));
+                const e = 1 - Math.pow(1 - p, 3);
+                yEnt = 22 * (1 - e);
+                sEnt = 0.96 + 0.04 * e;
+                opEnt = e;
+              }
+            }
+
+            let x = pose.x;
+            let y = pose.y + yEnt;
+            let scale = pose.scale * sEnt;
+            let rot = pose.rot;
+            let z = pose.z;
+            let opacity = opEnt;
+
+            if (d > 0 && chosenPose) {
+              if (i === chosenIdx) {
+                x = pose.x + (targetX - pose.x) * d;
+                y = pose.y + yEnt + (targetY - (pose.y + yEnt)) * d;
+                scale = (pose.scale * sEnt + (targetScale - pose.scale * sEnt) * d) * bounceFactor;
+                rot = pose.rot * (1 - d);
+                z = 300;
+              } else {
+                let dir = pose.x >= chosenPose.x ? 1 : -1;
+                if (Math.abs(pose.x - chosenPose.x) < 1) {
+                  dir = i > chosenIdx ? 1 : -1;
+                }
+                x = pose.x + dir * driftDist * d;
+                scale = pose.scale * sEnt * (1 - 0.45 * d);
+                opacity = opEnt * Math.max(0, 1 - 1.5 * d);
+              }
+            }
+
+            el.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scale(${scale.toFixed(4)}) rotate(${rot.toFixed(2)}deg)`;
+
+            if (lastZ[i] !== z) {
+              lastZ[i] = z;
+              el.style.zIndex = String(z);
+            }
+            const opStr = opacity.toFixed(3);
+            if (lastOp[i] !== opStr) {
+              lastOp[i] = opStr;
+              el.style.opacity = opStr;
+            }
+            const pe = d > 0.05 && i !== chosenIdx ? "none" : "";
+            if (lastPe[i] !== pe) {
+              lastPe[i] = pe;
+              el.style.pointerEvents = pe;
+            }
+          }
+
+          if (d > 0) {
+            const shX = (targetX - cx) * 0.82 * d;
+            const shY = ((targetY - cy) + (layout.isPortrait ? -18 : 0)) * d;
+            const shSX = 1 - 0.45 * d;
+            const shT = `translate3d(${shX.toFixed(2)}px, ${shY.toFixed(2)}px, 0) scaleX(${shSX.toFixed(4)})`;
+            if (lastShadowT !== shT) {
+              lastShadowT = shT;
+              shadowEl.style.transform = shT;
+            }
+            const dotOp = (1 - d).toFixed(3);
+            if (lastDotsOp !== dotOp) {
+              lastDotsOp = dotOp;
+              dotsEl.style.opacity = dotOp;
+            }
+          } else {
+            if (lastShadowT !== "") {
+              lastShadowT = "";
+              shadowEl.style.transform = "";
+            }
+            if (lastDotsOp !== "") {
+              lastDotsOp = "";
+              dotsEl.style.opacity = "";
+            }
+          }
+
+          requestAnimationFrame(tick);
+        }
+
+        document.addEventListener("visibilitychange", () => {
+          if (!document.hidden) {
+            lastTime = performance.now();
+          }
+        });
+
+        applyCategoryToRing(0);
+        computeLayout();
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(computeLayout);
+        }
+        waitForInitialImages();
+        requestAnimationFrame(tick);
+      })();
+    </script>
+  </body>
+</html>
