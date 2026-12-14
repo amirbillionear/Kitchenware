@@ -1,18 +1,19 @@
-const CACHE_VERSION = 'dyson-showroom-v1';
+const CACHE_VERSION = 'dyson-showroom-v2';
+const BASE_PATH = new URL('./', self.location.href).pathname;
 const STATIC_PRECACHE = [
-  '/',
-  '/fonts/RokhFaNum-ExtraLight.woff2',
-  '/fonts/RokhFaNum-Medium.woff2',
-  '/fonts/RokhFaNum-Bold.woff2',
-  '/fonts/PeydaWeb-Regular.woff2',
-  '/fonts/PeydaWeb-Medium.woff2',
-  '/fonts/PeydaWeb-SemiBold.woff2',
-  '/products/p_00.webp',
-  '/products/p_04.webp',
-  '/products/p_08.webp',
-  '/products/p_12.webp',
-  '/products/p_16.webp',
-  '/products/p_20.webp',
+  BASE_PATH,
+  `${BASE_PATH}fonts/RokhFaNum-ExtraLight.woff2`,
+  `${BASE_PATH}fonts/RokhFaNum-Medium.woff2`,
+  `${BASE_PATH}fonts/RokhFaNum-Bold.woff2`,
+  `${BASE_PATH}fonts/PeydaWeb-Regular.woff2`,
+  `${BASE_PATH}fonts/PeydaWeb-Medium.woff2`,
+  `${BASE_PATH}fonts/PeydaWeb-SemiBold.woff2`,
+  `${BASE_PATH}products/p_00.webp`,
+  `${BASE_PATH}products/p_04.webp`,
+  `${BASE_PATH}products/p_08.webp`,
+  `${BASE_PATH}products/p_12.webp`,
+  `${BASE_PATH}products/p_16.webp`,
+  `${BASE_PATH}products/p_20.webp`,
 ];
 
 self.addEventListener('install', (event) => {
@@ -46,8 +47,8 @@ self.addEventListener('activate', (event) => {
 function isCacheableAsset(url) {
   if (url.origin === self.location.origin) {
     return (
-      url.pathname.startsWith('/products/') ||
-      url.pathname.startsWith('/fonts/')
+      url.pathname.startsWith(`${BASE_PATH}products/`) ||
+      url.pathname.startsWith(`${BASE_PATH}fonts/`)
     );
   }
   return (
@@ -91,14 +92,14 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Stale-while-revalidate for document navigation
-  if (request.mode === 'navigate' || url.pathname === '/' || url.pathname === '/index.html') {
+  if (request.mode === 'navigate' || url.pathname === BASE_PATH || url.pathname === `${BASE_PATH}index.html`) {
     event.respondWith(
       caches.open(CACHE_VERSION).then((cache) =>
-        cache.match('/').then((cached) => {
+        cache.match(BASE_PATH).then((cached) => {
           const networkPromise = fetch(request)
             .then((response) => {
               if (response && response.status === 200) {
-                cache.put('/', response.clone()).catch(() => {});
+                cache.put(BASE_PATH, response.clone()).catch(() => {});
               }
               return response;
             })
